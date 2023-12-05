@@ -8,6 +8,7 @@
 * Clarify how to assign and use ids vs identifiers
 * Profile updates
 * Add best practices for working with Arabic
+* Add capability statement for the server side components reflecting what can actually be expected from a client side perspective
 
 **Profile Updates**
 * Maintain alignment with EMA and IDMP where needed
