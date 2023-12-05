@@ -1,5 +1,5 @@
 # List of updates planned for v1.1.0 of this IG:
-**Administrative Updates **
+**Administrative Updates**
 * Narrative text updates to increase clarity and understanding of ePI
 * Style updates (e.g., tables borders and text spacing)
 * Update best practice section on XHTML constraints (e.g., table errors)
