@@ -14,6 +14,15 @@
 # Best Practice
 
 # Artifacts
+PackagedProductDefinition.packaging.identifier changed from required to optional
+PackagedProductDefinition.name changed from 1..1 to 0..1
+PackagedProductDefinition - specialPrecautionsForStorage changed from 0..1 to 0..*
+ManufacturedItemDefinition.identifier changed from 1.. to 0..*
+Organization.contact.address changed from 1.. to 0..*
+RegulatedAuthorization.type changed from 0..1 to 1..1
+RegulatedAuthorization.status changed from 0..1 to 1..1
+
+
 
 # Downloads
 
