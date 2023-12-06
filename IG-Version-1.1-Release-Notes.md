@@ -1,4 +1,4 @@
-Summary of updates grouped by IG section
+# Summary of updates grouped by IG section
 # Home
 
 # Use Case
