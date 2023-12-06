@@ -20,7 +20,7 @@
 * More detailed product information (e.g., pack layers, reconstituted product, kit or combo product). Reuse UNICOM examples.
 
 
-# List of updates under consideration for version 2.0 of this IG
+# List of updates under consideration for a future version of this IG
 * Medical Devices
 * Veterinary Drugs
 * Terminology examples and regional requirements
