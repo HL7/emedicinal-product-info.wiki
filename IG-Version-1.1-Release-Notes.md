@@ -21,6 +21,7 @@ ManufacturedItemDefinition.identifier changed from 1.. to 0..*
 Organization.contact.address changed from 1.. to 0..*  
 RegulatedAuthorization.type changed from 0..1 to 1..1  
 RegulatedAuthorization.status changed from 0..1 to 1..1  
+RegulatedAuthorization.subject changed to allow MedicinalProductDefinition and PackagedProductDefinition
 
 
 
