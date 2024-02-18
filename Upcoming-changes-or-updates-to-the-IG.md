@@ -9,6 +9,7 @@
 * Profile updates
 * Add best practices for working with Arabic
 * Add capability statement for the server side components reflecting what can actually be expected from a client side perspective
+* Add standard URL for extensions; e.g., hl7.org/fhir/uv/emedicinal-product-info/extension/dummyValidationLink
 
 **Profile Updates**
 * Maintain alignment with EMA and IDMP where needed
