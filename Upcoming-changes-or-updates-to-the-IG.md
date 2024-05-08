@@ -15,7 +15,7 @@
 * Maintain alignment with EMA and IDMP where needed
 * Alignment with JFDA
 * Move Language from Bundle to Composition
-* add support for product images to the manufactured item
+* Add support for product images to the manufactured item
 
 **Sample Data**
 * Add at least one example for each element of the QRD templates (SmPC, Label and Package Leaflet)
