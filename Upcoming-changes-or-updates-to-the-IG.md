@@ -16,6 +16,8 @@
 * Alignment with JFDA
 * Move Language from Bundle to Composition
 * Add support for product images to the manufactured item
+* Composition parent section changes from 0..* to 1..*. Also include narrative text to explain that Bundles should only contain one document with a single parent section and many subsections.
+* Composition child section changes from 0..* to 1..* since there must be at least one child section in any ePI document
 
 **Sample Data**
 * Add at least one example for each element of the QRD templates (SmPC, Label and Package Leaflet)
