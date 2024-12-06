@@ -3,7 +3,8 @@
 * Narrative text updates to increase clarity and understanding of ePI
 * Style updates (e.g., tables borders and text spacing)
 * Update best practice section on XHTML constraints (e.g., table errors)
-* Update best practice section to explain how to handle images
+* Update best practice section to explain how to handle images (i.e., contained with extension)
+* update the Steps to Create diagrams to properly show how to handle images.
 * Clarify that this IG is the minimal requirements and a framework for all ePIs in the world (EMA, US, Brazil, Malaysia, Jordan). And how to handle region specific requirements or extensions
 * Clarify how to assign and use ids vs identifiers
 * Profile updates
