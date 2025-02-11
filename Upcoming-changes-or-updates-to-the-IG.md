@@ -11,6 +11,35 @@
 * Add best practices for working with Arabic
 * Add capability statement for the server side components reflecting what can actually be expected from a client side perspective
 * Add standard URL for extensions; e.g., hl7.org/fhir/uv/emedicinal-product-info/extension/dummyValidationLink
+* update to clarify that the extension is no longer needed for images. New format for images is as follows:
+```
+<Composition>
+…
+                <contained>
+                    <Binary>
+                        <id value="step0" />
+                        <contentType value="image/jpg" />
+                        <data value=”” />
+                    </Binary>
+                </contained>
+…
+                    <section id="f3505a60-0d4e-ee11-be6e-000d3aaa06fe">
+                        <title value="7. Instructions for Use of XELJANZ oral solution" />
+                        <code>
+              <coding>
+                <system value="[https://spor.ema.europa.eu/v1/lists/200000029659/terms/](https://urldefense.com/v3/__https:/spor.ema.europa.eu/v1/lists/200000029659/terms/__;!!H9nueQsQ!4RNOaMODanhB7_dn3XJeERpaeNg_MkFCtrHbBip2OIxlqQniFfKCoHrC8L3SZ1nNgfqBZwju7qsDgNe4oIAc8dvWrCFP-AtMQg$)" />
+                <code value="200000029916" />
+                <display value="7. Instructions for Use of XELJANZ oral solution" />
+              </coding>
+            </code>
+                        <text>
+                            <status value="generated" />
+                            <div xmlns="[http://www.w3.org/1999/xhtml](https://urldefense.com/v3/__http:/www.w3.org/1999/xhtml__;!!H9nueQsQ!4RNOaMODanhB7_dn3XJeERpaeNg_MkFCtrHbBip2OIxlqQniFfKCoHrC8L3SZ1nNgfqBZwju7qsDgNe4oIAc8dvWrCG5pBTGzg$)">
+                                <p><img src="#step0" alt="Contents of the carton" /></p>
+```
+
+
+
 
 **Profile Updates**
 * Maintain alignment with EMA and IDMP where needed
