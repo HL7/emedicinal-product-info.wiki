@@ -38,7 +38,24 @@
                                 <p><img src="#step0" alt="Contents of the carton" /></p>
 ```
 
+Add text explaining the three layers of FHIR validation:
+1.	Layer 1 – Technical validation rules (Common rules that apply to everyone using FHIR)
+Link to HL7’s [Validator](https://validator.fhir.org/). This validator covers the base technical rules that determine whether FHIR content is compliant. See bottom of the page for documentation and a link to download the app
+ 
 
+2.	Layer 2 – Profile validation rules (Common rules that apply to everyone using the ePI Implementation Guide)
+The next layer in validation is defined by the Profiles in the implementation guides. These profiles define what compliance rules are specific to ePI. 
+
+Profiles are always found on the Artifacts Summary page in implementation guides:
+a)	Link to the Vulcan ePI IG [Artifacts Summary](https://build.fhir.org/ig/HL7/emedicinal-product-info/artifacts.html)
+b)	Link to EMA’s ePI IG [Artifacts Summary](https://epi-dev.ema.europa.eu/fhirig/artifacts.html) 
+
+
+3.	Layer 3 – Business validation (Common rules that apply to everyone submitting to a specific regulator)
+Each regulator may have special rules unique to their jurisdiction. E.g., 
+-	Check to ensure language is correct
+-	Check to ensure the ePIs section headings comply with the regulator’s local template
+-	Check to ensure the controlled terminology, product identifiers, and organization identifiers in the ePI are compliant with TFDA’s terminology
 
 
 **Profile Updates**
