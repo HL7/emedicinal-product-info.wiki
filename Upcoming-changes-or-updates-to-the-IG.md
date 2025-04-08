@@ -66,6 +66,15 @@ Each regulator may have special rules unique to their jurisdiction. E.g.,
 * Composition parent section changes from 0..* to 1..1 since Bundles should only contain one document with a single parent section and many subsections.
 * Composition child section changes from 0..* to 1..* since there must be at least one child section in any ePI document
 
+PackagedProductDefinition.packaging.identifier changed from required to optional
+PackagedProductDefinition.name changed from 1..1 to 0..1
+PackagedProductDefinition - specialPrecautionsForStorage changed from 0..1 to 0..*
+ManufacturedItemDefinition.identifier changed from 1.. to 0..*
+Organization.contact.address changed from 1.. to 0..*
+RegulatedAuthorization.type changed from 0..1 to 1..1
+RegulatedAuthorization.status changed from 0..1 to 1..1
+RegulatedAuthorization.subject changed to allow MedicinalProductDefinition and PackagedProductDefinition
+
 **Sample Data**
 * Add at least one example for each element of the QRD templates (SmPC, Label and Package Leaflet)
 * More detailed product information (e.g., pack layers, reconstituted product, kit or combo product). Reuse UNICOM examples.
